@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -5,22 +6,132 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050b18">
 <title>VSELUNOX — Explore Beyond the Known</title>
+
 <style>
 :root{--bg:#050a16;--panel:#0a1426;--panel2:#0d1b31;--line:rgba(111,178,255,.16);--blue:#58baff;--cyan:#66f0ff;--muted:#8ea5c2;--white:#edf7ff;--glow:0 0 28px rgba(56,166,255,.18)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#12345b 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-button{font:inherit;color:inherit;cursor:pointer}.app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;padding:26px 16px;border-right:1px solid var(--line);background:rgba(4,10,22,.88);backdrop-filter:blur(18px);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:4px 10px 30px}.brand-mark{width:36px;height:36px;border:1px solid #4cbcff;border-radius:12px;display:grid;place-items:center;color:var(--cyan);box-shadow:var(--glow);font-size:19px}.brand-name{font-weight:800;letter-spacing:3px;font-size:17px}.brand-sub{font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:3px}.nav-label{font-size:10px;color:#6684a8;letter-spacing:2px;padding:14px 12px 8px}.nav{display:grid;gap:5px}.nav button{border:1px solid transparent;background:transparent;text-align:left;padding:11px 12px;border-radius:11px;color:#a9bdd5;display:flex;align-items:center;gap:12px;font-size:13px;transition:.2s}.nav button:hover,.nav button.active{background:linear-gradient(100deg,rgba(48,142,220,.18),rgba(40,95,160,.06));border-color:rgba(86,181,255,.22);color:white}.nav .ico{width:20px;text-align:center;font-size:16px}.sidebar-bottom{margin-top:auto;border:1px solid var(--line);border-radius:14px;padding:14px;background:linear-gradient(145deg,rgba(25,71,117,.25),rgba(7,17,34,.3))}.status{font-size:10px;color:#7fd9ff;letter-spacing:1.4px}.status:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#50e6c0;margin-right:7px;box-shadow:0 0 10px #50e6c0}.side-small{font-size:11px;color:var(--muted);line-height:1.5;margin-top:8px}
-main{min-width:0;padding:26px clamp(18px,4vw,54px) 50px;max-width:1600px;width:100%;margin:0 auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:30px}.crumb{font-size:11px;color:var(--muted);letter-spacing:1.5px}.crumb b{color:#c8eaff;font-weight:600}.top-actions{display:flex;gap:9px}.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:11px;background:#0a1629;color:#a9dfff}.hero{position:relative;overflow:hidden;border:1px solid rgba(94,182,255,.25);border-radius:22px;padding:clamp(24px,4vw,48px);min-height:300px;background:linear-gradient(105deg,rgba(7,18,37,.98) 0%,rgba(7,24,48,.91) 53%,rgba(8,35,63,.62) 100%),radial-gradient(circle at 78% 48%,#1b6598,transparent 36%);box-shadow:var(--glow)}.hero:before{content:"";position:absolute;width:350px;height:350px;border-radius:50%;right:7%;top:50%;transform:translateY(-50%);background:radial-gradient(circle at 35% 35%,#b9f3ff 0,#429bd3 8%,#123b70 30%,#07152a 62%,transparent 70%);filter:drop-shadow(0 0 38px rgba(73,174,255,.45));opacity:.85}.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 22%,#dff8ff 98%,transparent),radial-gradient(1px 1px at 37% 70%,#dff8ff 98%,transparent),radial-gradient(2px 2px at 66% 20%,#dff8ff 98%,transparent),radial-gradient(1px 1px at 89% 76%,#dff8ff 98%,transparent);pointer-events:none}.hero-content{position:relative;z-index:1;max-width:560px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--cyan);text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-2px;margin:16px 0}.hero h1 span{color:#70d5ff}.hero p{color:#a9bfd8;line-height:1.7;font-size:14px;max-width:470px}.primary{border:0;border-radius:10px;background:linear-gradient(100deg,#2796e9,#45d5ed);color:#04101e;font-weight:750;padding:12px 18px;box-shadow:0 8px 25px rgba(45,166,235,.22);margin-top:12px}.section-head{display:flex;justify-content:space-between;align-items:end;margin:34px 0 15px;gap:12px}.section-head h2{font-size:19px;margin:0;letter-spacing:.2px}.section-head p{margin:5px 0 0;color:var(--muted);font-size:12px}.tiny-link{border:0;background:transparent;color:#70cfff;font-size:12px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.feature{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(145deg,rgba(14,31,54,.92),rgba(7,16,31,.96));min-height:156px;transition:.22s;cursor:pointer}.feature:hover{transform:translateY(-3px);border-color:rgba(93,196,255,.48);box-shadow:var(--glow)}.feature-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:rgba(65,159,224,.13);border:1px solid rgba(92,187,255,.22);font-size:19px}.feature h3{font-size:14px;margin:14px 0 6px}.feature p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}.feature .arrow{float:right;color:#68caff;font-size:17px}.lower{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:14px}.panel{border:1px solid var(--line);border-radius:16px;background:rgba(9,20,38,.82);padding:19px}.panel h3{font-size:14px;margin:0 0 14px}.mission{display:flex;align-items:center;gap:13px;padding:12px 0;border-top:1px solid rgba(125,171,218,.1)}.mission:first-of-type{border-top:0}.mission-icon{width:38px;height:38px;flex:none;border-radius:11px;background:#102b48;display:grid;place-items:center}.mission b{display:block;font-size:12px}.mission small{color:var(--muted);font-size:10px}.pill{margin-left:auto;border:1px solid rgba(80,199,255,.2);border-radius:20px;padding:5px 8px;color:#83d9ff;font-size:9px;white-space:nowrap}.statline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:13px 8px;border-radius:12px;background:#0d1d33;text-align:center}.stat strong{display:block;color:#83d9ff;font-size:20px}.stat span{font-size:9px;color:var(--muted)}
-.page{display:none}.page.active{display:block}.page-title{font-size:30px;margin:5px 0 8px}.page-desc{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 24px}.content-card{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(9,20,38,.85);margin-bottom:13px}.content-card h3{margin:0 0 8px;font-size:15px}.content-card p{color:var(--muted);font-size:12px;line-height:1.6}.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:10px;color:#9edfff;margin:3px}.search{width:100%;border:1px solid var(--line);background:#071326;border-radius:11px;padding:13px;color:white;outline:none;margin:8px 0 15px}.search:focus{border-color:#53baff}.planet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.planet{border:1px solid var(--line);border-radius:14px;padding:14px;background:#0a192d;text-align:center;cursor:pointer}.planet .orb{height:64px;width:64px;border-radius:50%;margin:2px auto 12px;box-shadow:inset -12px -8px 20px #020812,0 0 22px rgba(83,174,255,.15)}.planet b{font-size:12px}.planet small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.chatbox{min-height:260px;display:flex;flex-direction:column;gap:12px}.bubble{max-width:85%;padding:12px 14px;border-radius:13px;background:#10243e;color:#d9edff;font-size:12px;line-height:1.6}.bubble.user{align-self:flex-end;background:#123b5b}.chatrow{display:flex;gap:8px}.chatrow input{flex:1;margin:0}.note{border-left:2px solid #4dbbff;padding:10px 13px;color:#9eb5ce;background:rgba(30,100,155,.08);font-size:11px;line-height:1.6;margin-top:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#12345b 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer}
+.app{display:grid;grid-template-columns:248px 1fr;min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;padding:26px 16px;border-right:1px solid var(--line);background:rgba(4,10,22,.88);backdrop-filter:blur(18px);display:flex;flex-direction:column;z-index:5}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 10px 30px}
+.brand-mark{width:36px;height:36px;border:1px solid #4cbcff;border-radius:12px;display:grid;place-items:center;color:var(--cyan);box-shadow:var(--glow);font-size:19px}
+.brand-name{font-weight:800;letter-spacing:3px;font-size:17px}
+.brand-sub{font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:3px}
+.nav-label{font-size:10px;color:#6684a8;letter-spacing:2px;padding:14px 12px 8px}
+.nav{display:grid;gap:5px}
+.nav button{border:1px solid transparent;background:transparent;text-align:left;padding:11px 12px;border-radius:11px;color:#a9bdd5;display:flex;align-items:center;gap:12px;font-size:13px;transition:.2s}
+.nav button:hover,.nav button.active{background:linear-gradient(100deg,rgba(48,142,220,.18),rgba(40,95,160,.06));border-color:rgba(86,181,255,.22);color:white}
+.nav .ico{width:20px;text-align:center;font-size:16px}
+.sidebar-bottom{margin-top:auto;border:1px solid var(--line);border-radius:14px;padding:14px;background:linear-gradient(145deg,rgba(25,71,117,.25),rgba(7,17,34,.3))}
+.status{font-size:10px;color:#7fd9ff;letter-spacing:1.4px}
+.status:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#50e6c0;margin-right:7px;box-shadow:0 0 10px #50e6c0}
+.side-small{font-size:11px;color:var(--muted);line-height:1.5;margin-top:8px}
+main{min-width:0;padding:26px clamp(18px,4vw,54px) 50px;max-width:1600px;width:100%;margin:0 auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:30px}
+.crumb{font-size:11px;color:var(--muted);letter-spacing:1.5px}
+.crumb b{color:#c8eaff;font-weight:600}
+.top-actions{display:flex;gap:9px}
+.icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:11px;background:#0a1629;color:#a9dfff}
+.hero{position:relative;overflow:hidden;border:1px solid rgba(94,182,255,.25);border-radius:22px;padding:clamp(24px,4vw,48px);min-height:300px;background:linear-gradient(105deg,rgba(7,18,37,.98) 0%,rgba(7,24,48,.91) 53%,rgba(8,35,63,.62) 100%),radial-gradient(circle at 78% 48%,#1b6598,transparent 36%);box-shadow:var(--glow)}
+.hero:before{content:"";position:absolute;width:350px;height:350px;border-radius:50%;right:7%;top:50%;transform:translateY(-50%);background:radial-gradient(circle at 35% 35%,#b9f3ff 0,#429bd3 8%,#123b70 30%,#07152a 62%,transparent 70%);filter:drop-shadow(0 0 38px rgba(73,174,255,.45));opacity:.85}
+.hero:after{content:"";position:absolute;inset:0;background-image:radial-gradient(1px 1px at 12% 22%,#dff8ff 98%,transparent),radial-gradient(1px 1px at 37% 70%,#dff8ff 98%,transparent),radial-gradient(2px 2px at 66% 20%,#dff8ff 98%,transparent),radial-gradient(1px 1px at 89% 76%,#dff8ff 98%,transparent);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:560px}
+.eyebrow{font-size:10px;letter-spacing:3px;color:var(--cyan);text-transform:uppercase}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-2px;margin:16px 0}
+.hero h1 span{color:#70d5ff}
+.hero p{color:#a9bfd8;line-height:1.7;font-size:14px;max-width:470px}
+.primary{border:0;border-radius:10px;background:linear-gradient(100deg,#2796e9,#45d5ed);color:#04101e;font-weight:750;padding:12px 18px;box-shadow:0 8px 25px rgba(45,166,235,.22);margin-top:12px}
+.primary:disabled{opacity:.55;cursor:not-allowed}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:34px 0 15px;gap:12px}
+.section-head h2{font-size:19px;margin:0;letter-spacing:.2px}
+.section-head p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.tiny-link{border:0;background:transparent;color:#70cfff;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.feature{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(145deg,rgba(14,31,54,.92),rgba(7,16,31,.96));min-height:156px;transition:.22s;cursor:pointer}
+.feature:hover{transform:translateY(-3px);border-color:rgba(93,196,255,.48);box-shadow:var(--glow)}
+.feature-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:rgba(65,159,224,.13);border:1px solid rgba(92,187,255,.22);font-size:19px}
+.feature h3{font-size:14px;margin:14px 0 6px}
+.feature p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}
+.feature .arrow{float:right;color:#68caff;font-size:17px}
+.lower{display:grid;grid-template-columns:1.2fr .8fr;gap:14px;margin-top:14px}
+.panel{border:1px solid var(--line);border-radius:16px;background:rgba(9,20,38,.82);padding:19px}
+.panel h3{font-size:14px;margin:0 0 14px}
+.mission{display:flex;align-items:center;gap:13px;padding:12px 0;border-top:1px solid rgba(125,171,218,.1)}
+.mission:first-of-type{border-top:0}
+.mission-icon{width:38px;height:38px;flex:none;border-radius:11px;background:#102b48;display:grid;place-items:center}
+.mission b{display:block;font-size:12px}
+.mission small{color:var(--muted);font-size:10px}
+.pill{margin-left:auto;border:1px solid rgba(80,199,255,.2);border-radius:20px;padding:5px 8px;color:#83d9ff;font-size:9px;white-space:nowrap}
+.statline{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.stat{padding:13px 8px;border-radius:12px;background:#0d1d33;text-align:center}
+.stat strong{display:block;color:#83d9ff;font-size:20px}
+.stat span{font-size:9px;color:var(--muted)}
+.page{display:none}
+.page.active{display:block}
+.page-title{font-size:30px;margin:5px 0 8px}
+.page-desc{color:var(--muted);font-size:13px;line-height:1.6;margin:0 0 24px}
+.content-card{border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(9,20,38,.85);margin-bottom:13px}
+.content-card h3{margin:0 0 8px;font-size:15px}
+.content-card p{color:var(--muted);font-size:12px;line-height:1.6}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:5px 9px;font-size:10px;color:#9edfff;margin:3px}
+.search{width:100%;border:1px solid var(--line);background:#071326;border-radius:11px;padding:13px;color:white;outline:none;margin:8px 0 15px}
+.search:focus{border-color:#53baff}
+.planet-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.planet{border:1px solid var(--line);border-radius:14px;padding:14px;background:#0a192d;text-align:center;cursor:pointer}
+.planet .orb{height:64px;width:64px;border-radius:50%;margin:2px auto 12px;box-shadow:inset -12px -8px 20px #020812,0 0 22px rgba(83,174,255,.15)}
+.planet b{font-size:12px}
+.planet small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.chatbox{min-height:260px;display:flex;flex-direction:column;gap:12px}
+.bubble{max-width:85%;padding:12px 14px;border-radius:13px;background:#10243e;color:#d9edff;font-size:12px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.bubble.user{align-self:flex-end;background:#123b5b}
+.chatrow{display:flex;gap:8px}
+.chatrow input{flex:1;margin:0;min-width:0}
+.note{border-left:2px solid #4dbbff;padding:10px 13px;color:#9eb5ce;background:rgba(30,100,155,.08);font-size:11px;line-height:1.6;margin-top:14px}
 .mobile-head{display:none}
-@media(max-width:900px){.app{grid-template-columns:1fr}.sidebar{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:rgba(4,10,22,.96)}.brand,.nav-label,.sidebar-bottom{display:none}.nav{display:flex;justify-content:space-around;gap:2px}.nav button{flex:1;justify-content:center;flex-direction:column;gap:3px;padding:7px 2px;font-size:9px}.nav .ico{font-size:17px}.app main{padding:17px 15px 100px}.topbar{margin-bottom:17px}.hero{min-height:300px}.hero:before{right:-90px;opacity:.42}.hero-content{max-width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lower{grid-template-columns:1fr}.planet-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:430px){.grid{gap:9px}.feature{padding:13px;min-height:150px}.hero h1{font-size:38px}.hero p{font-size:12px}.top-actions{display:none}.crumb{font-size:10px}.section-head h2{font-size:17px}}
+@media(max-width:900px){
+.app{grid-template-columns:1fr}
+.sidebar{position:fixed;top:auto;bottom:0;left:0;right:0;height:auto;padding:8px 8px calc(8px + env(safe-area-inset-bottom));border-right:0;border-top:1px solid var(--line);background:rgba(4,10,22,.96)}
+.brand,.nav-label,.sidebar-bottom{display:none}
+.nav{display:flex;justify-content:space-around;gap:2px}
+.nav button{flex:1;justify-content:center;flex-direction:column;gap:3px;padding:7px 2px;font-size:9px}
+.nav .ico{font-size:17px}
+.app main{padding:17px 15px 100px}
+.topbar{margin-bottom:17px}
+.hero{min-height:300px}
+.hero:before{right:-90px;opacity:.42}
+.hero-content{max-width:100%}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lower{grid-template-columns:1fr}
+.planet-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:430px){
+.grid{gap:9px}
+.feature{padding:13px;min-height:150px}
+.hero h1{font-size:38px}
+.hero p{font-size:12px}
+.top-actions{display:none}
+.crumb{font-size:10px}
+.section-head h2{font-size:17px}
+}
 </style>
 </head>
+
 <body>
 <div class="app">
+
 <aside class="sidebar">
-  <div class="brand"><div class="brand-mark">✦</div><div><div class="brand-name">VSELUNOX</div><div class="brand-sub">EXPLORE BEYOND THE KNOWN</div></div></div>
+  <div class="brand">
+    <div class="brand-mark">✦</div>
+    <div>
+      <div class="brand-name">VSELUNOX</div>
+      <div class="brand-sub">EXPLORE BEYOND THE KNOWN</div>
+    </div>
+  </div>
+
   <div class="nav-label">ПЛАТФОРМА</div>
+
   <nav class="nav" id="nav">
     <button class="active" data-page="home"><span class="ico">⌂</span>Главная</button>
     <button data-page="encyclopedia"><span class="ico">◉</span>Энциклопедия</button>
@@ -31,48 +142,355 @@ main{min-width:0;padding:26px clamp(18px,4vw,54px) 50px;max-width:1600px;width:1
     <button data-page="news"><span class="ico">▤</span>Новости</button>
     <button data-page="premium"><span class="ico">✦</span>Premium</button>
   </nav>
-  <div class="sidebar-bottom"><div class="status">СИСТЕМА ГОТОВА</div><div class="side-small">Исследуй известное. Открывай неизвестное.<br>VSELUNOX · 2026</div></div>
+
+  <div class="sidebar-bottom">
+    <div class="status">СИСТЕМА ГОТОВА</div>
+    <div class="side-small">Исследуй известное. Открывай неизвестное.<br>VSELUNOX · 2026</div>
+  </div>
 </aside>
+
 <main>
-  <div class="topbar"><div class="crumb">VSELUNOX <span style="color:#46617f">/</span> <b id="crumb">ЦЕНТР ИССЛЕДОВАНИЙ</b></div><div class="top-actions"><button class="icon-btn" title="Уведомления">♧</button><button class="icon-btn" title="Профиль">◉</button></div></div>
-  <section class="page active" id="home">
-    <div class="hero"><div class="hero-content"><div class="eyebrow">Космос начинается здесь</div><h1>EXPLORE<br><span>BEYOND</span><br>THE KNOWN.</h1><p>Твоя персональная исследовательская платформа. Изучай миры, открывай научные факты и отправляйся за пределы известного.</p><button class="primary" onclick="go('encyclopedia')">Начать исследование ↗</button></div></div>
-    <div class="section-head"><div><h2>Центр исследований</h2><p>Выбери направление своего путешествия</p></div><span class="tag">VSELUNOX SYSTEM</span></div>
-    <div class="grid">
-      <div class="feature" onclick="go('encyclopedia')"><div class="feature-icon">🪐</div><span class="arrow">↗</span><h3>Энциклопедия</h3><p>Планеты, звёзды, галактики и самые загадочные объекты Вселенной.</p></div>
-      <div class="feature" onclick="go('simulator')"><div class="feature-icon">🌌</div><span class="arrow">↗</span><h3>3D-симулятор</h3><p>Исследуй орбиты, масштабы и гравитацию в интерактивной среде.</p></div>
-      <div class="feature" onclick="go('ai')"><div class="feature-icon">✧</div><span class="arrow">↗</span><h3>Космический ИИ</h3><p>Задавай вопросы о космосе и разбирай сложные научные темы.</p></div>
-      <div class="feature" onclick="go('missions')"><div class="feature-icon">🚀</div><span class="arrow">↗</span><h3>Миссии и открытия</h3><p>Знакомься с исследованиями NASA, ESA и космических агентств.</p></div>
-      <div class="feature" onclick="go('academy')"><div class="feature-icon">🎓</div><span class="arrow">↗</span><h3>Академия</h3><p>Проверяй знания, проходи испытания и открывай достижения.</p></div>
-      <div class="feature" onclick="go('news')"><div class="feature-icon">📡</div><span class="arrow">↗</span><h3>Новости космоса</h3><p>Научные события, новые миссии и открытия человечества.</p></div>
+  <div class="topbar">
+    <div class="crumb">VSELUNOX <span style="color:#46617f">/</span> <b id="crumb">ЦЕНТР ИССЛЕДОВАНИЙ</b></div>
+    <div class="top-actions">
+      <button class="icon-btn" title="Уведомления">♧</button>
+      <button class="icon-btn" title="Профиль">◉</button>
     </div>
-    <div class="lower"><div class="panel"><h3>На повестке исследования</h3><div class="mission"><div class="mission-icon">🔴</div><div><b>Марс: поиск следов древней воды</b><small>Планетология · Исследовательская тема</small></div><span class="pill">ИЗУЧИТЬ</span></div><div class="mission"><div class="mission-icon">🕳️</div><div><b>Чёрные дыры и горизонт событий</b><small>Астрофизика · Фундаментальные явления</small></div><span class="pill">ИЗУЧИТЬ</span></div><div class="mission"><div class="mission-icon">✨</div><div><b>Экзопланеты у далёких звёзд</b><small>Астрономия · Поиск новых миров</small></div><span class="pill">ИЗУЧИТЬ</span></div></div><div class="panel"><h3>Система VSELUNOX</h3><div class="statline"><div class="stat"><strong>08</strong><span>РАЗДЕЛОВ</span></div><div class="stat"><strong>∞</strong><span>ОТКРЫТИЙ</span></div><div class="stat"><strong>01</strong><span>МИССИЯ</span></div></div><div class="note">Это интерфейсная версия платформы. Реальные данные, ИИ, 3D-модели и платежи подключаются отдельными этапами.</div></div></div>
+  </div>
+
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Космос начинается здесь</div>
+        <h1>EXPLORE<br><span>BEYOND</span><br>THE KNOWN.</h1>
+        <p>Твоя персональная исследовательская платформа. Изучай миры, открывай научные факты и отправляйся за пределы известного.</p>
+        <button class="primary" onclick="go('encyclopedia')">Начать исследование ↗</button>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <div>
+        <h2>Центр исследований</h2>
+        <p>Выбери направление своего путешествия</p>
+      </div>
+      <span class="tag">VSELUNOX SYSTEM</span>
+    </div>
+
+    <div class="grid">
+      <div class="feature" onclick="go('encyclopedia')">
+        <div class="feature-icon">🪐</div><span class="arrow">↗</span>
+        <h3>Энциклопедия</h3>
+        <p>Планеты, звёзды, галактики и самые загадочные объекты Вселенной.</p>
+      </div>
+      <div class="feature" onclick="go('simulator')">
+        <div class="feature-icon">🌌</div><span class="arrow">↗</span>
+        <h3>3D-симулятор</h3>
+        <p>Исследуй орбиты, масштабы и гравитацию в интерактивной среде.</p>
+      </div>
+      <div class="feature" onclick="go('ai')">
+        <div class="feature-icon">✧</div><span class="arrow">↗</span>
+        <h3>Космический ИИ</h3>
+        <p>Задавай вопросы о космосе и разбирай сложные научные темы.</p>
+      </div>
+      <div class="feature" onclick="go('missions')">
+        <div class="feature-icon">🚀</div><span class="arrow">↗</span>
+        <h3>Миссии и открытия</h3>
+        <p>Знакомься с исследованиями NASA, ESA и космических агентств.</p>
+      </div>
+      <div class="feature" onclick="go('academy')">
+        <div class="feature-icon">🎓</div><span class="arrow">↗</span>
+        <h3>Академия</h3>
+        <p>Проверяй знания, проходи испытания и открывай достижения.</p>
+      </div>
+      <div class="feature" onclick="go('news')">
+        <div class="feature-icon">📡</div><span class="arrow">↗</span>
+        <h3>Новости космоса</h3>
+        <p>Научные события, новые миссии и открытия человечества.</p>
+      </div>
+    </div>
+
+    <div class="lower">
+      <div class="panel">
+        <h3>На повестке исследования</h3>
+        <div class="mission">
+          <div class="mission-icon">🔴</div>
+          <div><b>Марс: поиск следов древней воды</b><small>Планетология · Исследовательская тема</small></div>
+          <span class="pill">ИЗУЧИТЬ</span>
+        </div>
+        <div class="mission">
+          <div class="mission-icon">🕳️</div>
+          <div><b>Чёрные дыры и горизонт событий</b><small>Астрофизика · Фундаментальные явления</small></div>
+          <span class="pill">ИЗУЧИТЬ</span>
+        </div>
+        <div class="mission">
+          <div class="mission-icon">✨</div>
+          <div><b>Экзопланеты у далёких звёзд</b><small>Астрономия · Поиск новых миров</small></div>
+          <span class="pill">ИЗУЧИТЬ</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Система VSELUNOX</h3>
+        <div class="statline">
+          <div class="stat"><strong>08</strong><span>РАЗДЕЛОВ</span></div>
+          <div class="stat"><strong>∞</strong><span>ОТКРЫТИЙ</span></div>
+          <div class="stat"><strong>01</strong><span>МИССИЯ</span></div>
+        </div>
+        <div class="note">Это интерфейсная версия платформы. Реальные данные, 3D-модели и платежи подключаются отдельными этапами.</div>
+      </div>
+    </div>
   </section>
-  <section class="page" id="encyclopedia"><h1 class="page-title">Энциклопедия Вселенной</h1><p class="page-desc">Исследуй небесные тела и физические явления — от ближайших планет до далёких галактик.</p><input class="search" placeholder="Поиск по энциклопедии…" oninput="filterPlanets(this.value)"><div class="planet-grid" id="planetGrid">
-    <div class="planet" data-name="меркурий"><div class="orb" style="background:radial-gradient(circle at 30% 28%,#c8b8a5,#75685e 55%,#26232a)"></div><b>Меркурий</b><small>Планета земной группы</small></div>
-    <div class="planet" data-name="венера"><div class="orb" style="background:radial-gradient(circle at 35% 30%,#ffe2a1,#bd7946 58%,#432a28)"></div><b>Венера</b><small>Плотная атмосфера</small></div>
-    <div class="planet" data-name="земля"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#a2e5ff,#2677b7 48%,#153b2e 60%,#081b32)"></div><b>Земля</b><small>Наш космический дом</small></div>
-    <div class="planet" data-name="марс"><div class="orb" style="background:radial-gradient(circle at 30% 28%,#ffb078,#b94b31 60%,#3c1d21)"></div><b>Марс</b><small>Красная планета</small></div>
-    <div class="planet" data-name="юпитер"><div class="orb" style="background:repeating-linear-gradient(0deg,#bd8b65 0 7px,#ead0a7 8px 13px,#76513f 14px 18px)"></div><b>Юпитер</b><small>Газовый гигант</small></div>
-    <div class="planet" data-name="сатурн"><div class="orb" style="background:radial-gradient(circle,#e6c58e 0 42%,transparent 44%),linear-gradient(12deg,transparent 39%,#b99d76 41% 47%,#e6d2a4 49% 53%,transparent 55%)"></div><b>Сатурн</b><small>Мир колец</small></div>
-    <div class="planet" data-name="уран"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#d7ffff,#68b8c9 60%,#1c536b)"></div><b>Уран</b><small>Ледяной гигант</small></div>
-    <div class="planet" data-name="нептун"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#8ccaff,#2459bd 60%,#101d55)"></div><b>Нептун</b><small>Дальний гигант</small></div>
-  </div><div class="note">Карточки планет сейчас демонстрационные. На следующем этапе добавим подробные научные статьи, изображения и проверенные источники.</div></section>
-  <section class="page" id="simulator"><h1 class="page-title">Космический симулятор</h1><p class="page-desc">Лаборатория для изучения космических масштабов и физических явлений.</p><div class="content-card"><h3>Лаборатория орбит</h3><p>В будущей версии здесь появится интерактивная 3D-модель Солнечной системы с управлением скоростью времени, масштабом и положением планет.</p><div style="height:210px;border:1px solid var(--line);border-radius:13px;display:grid;place-items:center;background:radial-gradient(circle at center,#123b61 0,#07172b 38%,#050c18 72%);font-size:42px">☀️　🪐　🌍</div><div class="note">3D-движок пока не подключён. Это экран будущего модуля, а не действующая физическая симуляция.</div></div><div class="grid"><div class="feature"><div class="feature-icon">🕳️</div><h3>Гравитация</h3><p>Моделирование искривления пространства-времени.</p></div><div class="feature"><div class="feature-icon">📏</div><h3>Космические масштабы</h3><p>Сравнение размеров и расстояний.</p></div><div class="feature"><div class="feature-icon">💫</div><h3>Скорость света</h3><p>Путешествие по расстояниям Вселенной.</p></div></div></section>
-  <section class="page" id="ai"><h1 class="page-title">Космический ИИ</h1><p class="page-desc">Твой интеллектуальный помощник в исследовании Вселенной.</p><div class="content-card"><div class="chatbox" id="chat"><div class="bubble">Привет, исследователь! Я — будущий космический ИИ VSELUNOX. Здесь появится возможность задавать вопросы об астрономии, астрофизике и космических миссиях.</div></div><div class="chatrow"><input class="search" id="question" placeholder="Например: как образуются чёрные дыры?" onkeydown="if(event.key==='Enter')sendQuestion()"><button class="primary" style="margin:0" onclick="sendQuestion()">Отправить</button></div><div class="note">Чат пока демонстрационный: подключение настоящей ИИ-модели и серверной части — отдельный следующий этап.</div></div></section>
-  <section class="page" id="missions"><h1 class="page-title">Миссии и открытия</h1><p class="page-desc">Человечество исследует космос с помощью автоматических станций, телескопов и пилотируемых экспедиций.</p><div class="content-card"><h3>Исследовательские направления</h3><div class="mission"><div class="mission-icon">🔴</div><div><b>Марс и планетарные роверы</b><small>Поиск следов древней среды, пригодной для жизни</small></div><span class="pill">МАРС</span></div><div class="mission"><div class="mission-icon">🔭</div><div><b>Космический телескоп James Webb</b><small>Наблюдение ранней Вселенной и атмосфер экзопланет</small></div><span class="pill">КОСМОС</span></div><div class="mission"><div class="mission-icon">🌕</div><div><b>Лунные исследовательские программы</b><small>Научные и технологические задачи у Луны</small></div><span class="pill">ЛУНА</span></div></div></section>
-  <section class="page" id="academy"><h1 class="page-title">Академия VSELUNOX</h1><p class="page-desc">Учись понимать Вселенную и проверяй свои знания.</p><div class="content-card"><h3>Мини-викторина</h3><p>Какая планета Солнечной системы известна самой большой системой колец?</p><div id="quiz" style="display:grid;gap:8px"><button class="feature" onclick="answer(this,false)">Юпитер</button><button class="feature" onclick="answer(this,true)">Сатурн</button><button class="feature" onclick="answer(this,false)">Нептун</button></div><p id="quizResult" aria-live="polite"></p></div></section>
-  <section class="page" id="news"><h1 class="page-title">Новости космоса</h1><p class="page-desc">Лента научных открытий, запусков и событий космической отрасли.</p><div class="content-card"><h3>Научная лента</h3><p>Здесь появятся свежие публикации NASA, ESA и других научных организаций с датами, ссылками на первоисточники и краткими объяснениями.</p><span class="tag">NASA</span><span class="tag">ESA</span><span class="tag">JWST</span><span class="tag">SPACEFLIGHT</span><div class="note">Автоматическая загрузка новостей пока не подключена.</div></div></section>
-  <section class="page" id="premium"><h1 class="page-title">VSELUNOX Premium</h1><p class="page-desc">Расширенные инструменты и особые возможности для исследователей.</p><div class="content-card"><span class="tag">ПЛАНИРУЕТСЯ</span><h3 style="font-size:22px;margin-top:14px">Исследуй глубже.</h3><p>В Premium могут войти расширенные сценарии ИИ, дополнительные симуляции, тематические курсы, персональные подборки и эксклюзивные материалы.</p><div class="note">Платежи и подписки не подключены. Никаких списаний сейчас не происходит.</div></div></section>
+
+  <section class="page" id="encyclopedia">
+    <h1 class="page-title">Энциклопедия Вселенной</h1>
+    <p class="page-desc">Исследуй небесные тела и физические явления — от ближайших планет до далёких галактик.</p>
+    <input class="search" placeholder="Поиск по энциклопедии…" oninput="filterPlanets(this.value)">
+
+    <div class="planet-grid" id="planetGrid">
+      <div class="planet" data-name="меркурий"><div class="orb" style="background:radial-gradient(circle at 30% 28%,#c8b8a5,#75685e 55%,#26232a)"></div><b>Меркурий</b><small>Планета земной группы</small></div>
+      <div class="planet" data-name="венера"><div class="orb" style="background:radial-gradient(circle at 35% 30%,#ffe2a1,#bd7946 58%,#432a28)"></div><b>Венера</b><small>Плотная атмосфера</small></div>
+      <div class="planet" data-name="земля"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#a2e5ff,#2677b7 48%,#153b2e 60%,#081b32)"></div><b>Земля</b><small>Наш космический дом</small></div>
+      <div class="planet" data-name="марс"><div class="orb" style="background:radial-gradient(circle at 30% 28%,#ffb078,#b94b31 60%,#3c1d21)"></div><b>Марс</b><small>Красная планета</small></div>
+      <div class="planet" data-name="юпитер"><div class="orb" style="background:repeating-linear-gradient(0deg,#bd8b65 0 7px,#ead0a7 8px 13px,#76513f 14px 18px)"></div><b>Юпитер</b><small>Газовый гигант</small></div>
+      <div class="planet" data-name="сатурн"><div class="orb" style="background:radial-gradient(circle,#e6c58e 0 42%,transparent 44%),linear-gradient(12deg,transparent 39%,#b99d76 41% 47%,#e6d2a4 49% 53%,transparent 55%)"></div><b>Сатурн</b><small>Мир колец</small></div>
+      <div class="planet" data-name="уран"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#d7ffff,#68b8c9 60%,#1c536b)"></div><b>Уран</b><small>Ледяной гигант</small></div>
+      <div class="planet" data-name="нептун"><div class="orb" style="background:radial-gradient(circle at 30% 25%,#8ccaff,#2459bd 60%,#101d55)"></div><b>Нептун</b><small>Дальний гигант</small></div>
+    </div>
+
+    <div class="note">Карточки планет сейчас демонстрационные. На следующем этапе добавим подробные научные статьи, изображения и проверенные источники.</div>
+  </section>
+
+  <section class="page" id="simulator">
+    <h1 class="page-title">Космический симулятор</h1>
+    <p class="page-desc">Лаборатория для изучения космических масштабов и физических явлений.</p>
+    <div class="content-card">
+      <h3>Лаборатория орбит</h3>
+      <p>В будущей версии здесь появится интерактивная 3D-модель Солнечной системы с управлением скоростью времени, масштабом и положением планет.</p>
+      <div style="height:210px;border:1px solid var(--line);border-radius:13px;display:grid;place-items:center;background:radial-gradient(circle at center,#123b61 0,#07172b 38%,#050c18 72%);font-size:42px">☀️　🪐　🌍</div>
+      <div class="note">3D-движок пока не подключён. Это экран будущего модуля, а не действующая физическая симуляция.</div>
+    </div>
+    <div class="grid">
+      <div class="feature"><div class="feature-icon">🕳️</div><h3>Гравитация</h3><p>Моделирование искривления пространства-времени.</p></div>
+      <div class="feature"><div class="feature-icon">📏</div><h3>Космические масштабы</h3><p>Сравнение размеров и расстояний.</p></div>
+      <div class="feature"><div class="feature-icon">💫</div><h3>Скорость света</h3><p>Путешествие по расстояниям Вселенной.</p></div>
+    </div>
+  </section>
+
+  <section class="page" id="ai">
+    <h1 class="page-title">Космический ИИ</h1>
+    <p class="page-desc">Твой интеллектуальный помощник в исследовании Вселенной.</p>
+
+    <div class="content-card">
+      <div class="chatbox" id="chat" aria-live="polite">
+        <div class="bubble">Привет, исследователь! Я — VSELUNOX AI. Задавай вопросы об астрономии, астрофизике, планетах и космических миссиях. Постараюсь объяснить даже самые сложные темы понятно.</div>
+      </div>
+
+      <div class="chatrow">
+        <input
+          class="search"
+          id="question"
+          placeholder="Например: как образуются чёрные дыры?"
+          maxlength="8000"
+          onkeydown="if(event.key==='Enter'){event.preventDefault();sendQuestion()}"
+        >
+        <button class="primary" id="sendButton" style="margin:0" onclick="sendQuestion()">Отправить</button>
+      </div>
+
+      <div class="note">VSELUNOX AI подключается к GigaChat через защищённую серверную функцию Supabase.</div>
+    </div>
+  </section>
+
+  <section class="page" id="missions">
+    <h1 class="page-title">Миссии и открытия</h1>
+    <p class="page-desc">Человечество исследует космос с помощью автоматических станций, телескопов и пилотируемых экспедиций.</p>
+    <div class="content-card">
+      <h3>Исследовательские направления</h3>
+      <div class="mission">
+        <div class="mission-icon">🔴</div>
+        <div><b>Марс и планетарные роверы</b><small>Поиск следов древней среды, пригодной для жизни</small></div>
+        <span class="pill">МАРС</span>
+      </div>
+      <div class="mission">
+        <div class="mission-icon">🔭</div>
+        <div><b>Космический телескоп James Webb</b><small>Наблюдение ранней Вселенной и атмосфер экзопланет</small></div>
+        <span class="pill">КОСМОС</span>
+      </div>
+      <div class="mission">
+        <div class="mission-icon">🌕</div>
+        <div><b>Лунные исследовательские программы</b><small>Научные и технологические задачи у Луны</small></div>
+        <span class="pill">ЛУНА</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="page" id="academy">
+    <h1 class="page-title">Академия VSELUNOX</h1>
+    <p class="page-desc">Учись понимать Вселенную и проверяй свои знания.</p>
+    <div class="content-card">
+      <h3>Мини-викторина</h3>
+      <p>Какая планета Солнечной системы известна самой большой системой колец?</p>
+      <div id="quiz" style="display:grid;gap:8px">
+        <button class="feature" onclick="answer(this,false)">Юпитер</button>
+        <button class="feature" onclick="answer(this,true)">Сатурн</button>
+        <button class="feature" onclick="answer(this,false)">Нептун</button>
+      </div>
+      <p id="quizResult" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="page" id="news">
+    <h1 class="page-title">Новости космоса</h1>
+    <p class="page-desc">Лента научных открытий, запусков и событий космической отрасли.</p>
+    <div class="content-card">
+      <h3>Научная лента</h3>
+      <p>Здесь появятся свежие публикации NASA, ESA и других научных организаций с датами, ссылками на первоисточники и краткими объяснениями.</p>
+      <span class="tag">NASA</span><span class="tag">ESA</span><span class="tag">JWST</span><span class="tag">SPACEFLIGHT</span>
+      <div class="note">Автоматическая загрузка новостей пока не подключена.</div>
+    </div>
+  </section>
+
+  <section class="page" id="premium">
+    <h1 class="page-title">VSELUNOX Premium</h1>
+    <p class="page-desc">Расширенные инструменты и особые возможности для исследователей.</p>
+    <div class="content-card">
+      <span class="tag">ПЛАНИРУЕТСЯ</span>
+      <h3 style="font-size:22px;margin-top:14px">Исследуй глубже.</h3>
+      <p>В Premium могут войти расширенные сценарии ИИ, дополнительные симуляции, тематические курсы, персональные подборки и эксклюзивные материалы.</p>
+      <div class="note">Платежи и подписки не подключены. Никаких списаний сейчас не происходит.</div>
+    </div>
+  </section>
+
 </main>
 </div>
+
 <script>
-const names={home:'ЦЕНТР ИССЛЕДОВАНИЙ',encyclopedia:'ЭНЦИКЛОПЕДИЯ',simulator:'СИМУЛЯТОР',ai:'КОСМИЧЕСКИЙ ИИ',missions:'МИССИИ',academy:'АКАДЕМИЯ',news:'НОВОСТИ',premium:'PREMIUM'};
-function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=names[id]||'VSELUNOX';window.scrollTo({top:0,behavior:'smooth'});}
-document.getElementById('nav').addEventListener('click',e=>{const b=e.target.closest('button[data-page]');if(b)go(b.dataset.page)});
-function filterPlanets(q){document.querySelectorAll('.planet').forEach(p=>p.style.display=p.dataset.name.includes(q.toLowerCase().trim())?'block':'none')}
-function sendQuestion(){const i=document.getElementById('question'),v=i.value.trim();if(!v)return;const c=document.getElementById('chat');const b=document.createElement('div');b.className='bubble user';b.textContent=v;c.appendChild(b);const r=document.createElement('div');r.className='bubble';r.textContent='В демонстрационной версии ответы ИИ ещё не подключены. На следующем этапе подключим настоящую модель, чтобы VSELUNOX мог отвечать на научные вопросы.';c.appendChild(r);i.value='';c.scrollTop=c.scrollHeight}
-function answer(btn,ok){document.getElementById('quizResult').textContent=ok?'Верно! Сатурн известен своей яркой и обширной системой колец.':'Пока неверно. Попробуй ещё раз!';document.getElementById('quizResult').style.color=ok?'#70e6c2':'#ffb78a'}
+const names = {
+  home:'ЦЕНТР ИССЛЕДОВАНИЙ',
+  encyclopedia:'ЭНЦИКЛОПЕДИЯ',
+  simulator:'СИМУЛЯТОР',
+  ai:'КОСМИЧЕСКИЙ ИИ',
+  missions:'МИССИИ',
+  academy:'АКАДЕМИЯ',
+  news:'НОВОСТИ',
+  premium:'PREMIUM'
+};
+
+function go(id) {
+  document.querySelectorAll('.page').forEach(p =>
+    p.classList.toggle('active', p.id === id)
+  );
+
+  document.querySelectorAll('.nav button').forEach(b =>
+    b.classList.toggle('active', b.dataset.page === id)
+  );
+
+  document.getElementById('crumb').textContent =
+    names[id] || 'VSELUNOX';
+
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+document.getElementById('nav').addEventListener('click', e => {
+  const b = e.target.closest('button[data-page]');
+  if (b) go(b.dataset.page);
+});
+
+function filterPlanets(q) {
+  document.querySelectorAll('.planet').forEach(p => {
+    p.style.display = p.dataset.name.includes(q.toLowerCase().trim())
+      ? 'block'
+      : 'none';
+  });
+}
+
+/* VSELUNOX AI — SUPABASE CONNECTION */
+
+const SUPABASE_URL =
+  "https://fsfzvzenggixrxqqwsdb.supabase.co";
+
+const SUPABASE_KEY =
+  "sb_publishable_av_waEutNV7Aw1_OYd34pQ_ffi-XSWQ";
+
+let aiBusy = false;
+
+async function sendQuestion() {
+  const input = document.getElementById('question');
+  const chat = document.getElementById('chat');
+  const button = document.getElementById('sendButton');
+
+  const message = input.value.trim();
+
+  if (!message || aiBusy) return;
+
+  aiBusy = true;
+  button.disabled = true;
+  button.textContent = 'Ожидание...';
+
+  const userBubble = document.createElement('div');
+  userBubble.className = 'bubble user';
+  userBubble.textContent = message;
+  chat.appendChild(userBubble);
+
+  const loading = document.createElement('div');
+  loading.className = 'bubble';
+  loading.textContent = 'VSELUNOX AI анализирует вопрос...';
+  chat.appendChild(loading);
+
+  input.value = '';
+  chat.scrollTop = chat.scrollHeight;
+
+  try {
+    const response = await fetch(
+      `${SUPABASE_URL}/functions/v1/gigachat`,
+      {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SUPABASE_KEY
+        },
+        body: JSON.stringify({
+          message: message
+        })
+      }
+    );
+
+    const data = await response.json();
+
+    if (!response.ok || !data.success) {
+      throw new Error(
+        data.error || `Ошибка сервера: ${response.status}`
+      );
+    }
+
+    loading.textContent =
+      data.reply || 'ИИ не вернул ответ. Попробуй ещё раз.';
+
+  } catch (error) {
+    console.error('VSELUNOX AI error:', error);
+
+    loading.textContent =
+      'Не удалось получить ответ. Проверь подключение и попробуй ещё раз.';
+  } finally {
+    aiBusy = false;
+    button.disabled = false;
+    button.textContent = 'Отправить';
+    chat.scrollTop = chat.scrollHeight;
+    input.focus();
+  }
+}
+
+/* ACADEMY QUIZ */
+
+function answer(btn, ok) {
+  document.getElementById('quizResult').textContent =
+    ok
+      ? 'Верно! Сатурн известен своей яркой и обширной системой колец.'
+      : 'Пока неверно. Попробуй ещё раз!';
+
+  document.getElementById('quizResult').style.color =
+    ok ? '#70e6c2' : '#ffb78a';
+}
 </script>
+
 </body>
 </html>
